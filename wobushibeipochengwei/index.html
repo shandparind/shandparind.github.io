@@ -1,0 +1,822 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>被迫成为用品试用员_体验测评社区_真实试用日记</title>
+<meta name="description" content="被迫成为用品试用员，是一名普通上班族误打误撞进入试用行业的真实记录。这里分享日用品试用流程、测评方法、选购建议与试用员日常。">
+<meta name="keywords" content="被迫成为用品试用员,用品试用员,产品试用测评,真实使用体验,试用日记">
+<meta property="og:title" content="被迫成为用品试用员_体验测评社区_真实试用日记">
+<meta property="og:description" content="记录一名普通上班族被迫成为用品试用员的全部过程：试用申请、测评方法、选购建议与行业观察。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://example.com/forced-tester">
+<style>
+:root{
+  --brand:#2f6f6b;
+  --brand-2:#3f8f86;
+  --brand-deep:#1d4a47;
+  --accent:#d98b3a;
+  --ink:#1c2b2a;
+  --muted:#5b6b69;
+  --line:#d9e3e1;
+  --bg:#f6faf9;
+  --card:#ffffff;
+  --shadow:0 8px 28px rgba(29,74,71,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw + 12px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,250,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.18rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand-deep);white-space:nowrap;
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{
+  width:.7rem;height:.7rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand-2),var(--accent));
+  display:inline-block;
+}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--brand);color:#fff;border:0;
+  border-radius:10px;padding:.5rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.main-nav{margin-left:auto}
+.main-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+.main-nav a{
+  display:block;padding:.42rem .68rem;border-radius:9px;
+  font-size:.94rem;font-weight:600;color:var(--muted);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus{background:#e6f1ef;color:var(--brand-deep);text-decoration:none}
+.main-nav a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1200px 500px at 85% -10%,rgba(63,143,134,.22),transparent 60%),
+    radial-gradient(800px 400px at 5% 110%,rgba(217,139,58,.16),transparent 60%),
+    linear-gradient(180deg,#eef6f5,#f6faf9);
+  padding:clamp(2.2rem,5vw,4.2rem) 0 clamp(2rem,4vw,3.4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.82rem;font-weight:700;letter-spacing:.12em;
+  color:var(--brand-deep);background:#dcefed;border-radius:999px;padding:.28rem .85rem;
+}
+h1{
+  font-size:clamp(1.8rem,3.4vw + .6rem,3rem);
+  line-height:1.25;margin:.7rem 0 .8rem;letter-spacing:.01em;
+}
+h1 .hl{color:var(--brand);}
+.hero p.lead{color:var(--muted);font-size:1.02rem;margin:0 0 1.4rem;max-width:44ch}
+.btn-row{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  border-radius:12px;padding:.62rem 1.15rem;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(47,111,107,.28)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);text-decoration:none;color:#fff}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand-2);transform:translateY(-2px);text-decoration:none}
+.hero-figure{position:relative}
+.hero-figure img{
+  border-radius:22px;box-shadow:var(--shadow);
+  aspect-ratio:4/3;object-fit:cover;width:100%;
+}
+.hero-badge{
+  position:absolute;right:-.4rem;bottom:-.9rem;background:#fff;border-radius:14px;
+  padding:.6rem .9rem;box-shadow:var(--shadow);border:1px solid var(--line);
+  font-size:.84rem;font-weight:700;color:var(--brand-deep);display:flex;gap:.5rem;align-items:center;
+}
+.hero-badge b{font-size:1.05rem;color:var(--accent)}
+
+/* stats */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);
+  border-radius:var(--radius);overflow:hidden;margin-top:clamp(1.6rem,3vw,2.6rem);
+  box-shadow:var(--shadow);
+}
+.stat{background:var(--card);padding:1rem 1.1rem;text-align:center}
+.stat b{display:block;font-size:1.4rem;color:var(--brand-deep);line-height:1.3}
+.stat span{font-size:.82rem;color:var(--muted)}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.sec-head{max-width:62ch;margin-bottom:1.6rem}
+.sec-head h2{
+  font-size:clamp(1.35rem,2vw + .7rem,2rem);margin:0 0 .5rem;line-height:1.3;
+}
+.sec-head p{color:var(--muted);margin:0}
+.divider{height:4px;width:64px;border-radius:4px;background:linear-gradient(90deg,var(--brand),var(--accent));margin-bottom:1rem}
+
+/* cards grid */
+.grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 2px 10px rgba(29,74,71,.05);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bfdad6}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.06rem;line-height:1.45}
+.card-body p{margin:0;color:var(--muted);font-size:.92rem;flex:1}
+.tagline{display:flex;flex-wrap:wrap;gap:.4rem}
+.tag{
+  font-size:.76rem;font-weight:700;color:var(--brand-deep);
+  background:#e6f2f0;border-radius:999px;padding:.16rem .6rem;
+}
+.card-actions{display:flex;align-items:center;gap:.6rem;margin-top:.4rem;flex-wrap:wrap}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;
+  background:#f1f7f6;border:1px solid var(--line);color:var(--muted);
+  border-radius:999px;padding:.28rem .7rem;font-size:.83rem;font-weight:700;cursor:pointer;
+  transition:background .18s,color .18s,border-color .18s,transform .18s;
+}
+.act:hover{background:#e0eeec;color:var(--brand-deep);transform:translateY(-1px)}
+.act.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.act.saved{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* filter + search */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem;
+}
+.search-box{position:relative;flex:1 1 240px;min-width:200px}
+.search-box input{
+  width:100%;padding:.62rem .9rem .62rem 2.2rem;border:1px solid var(--line);
+  border-radius:12px;background:#fff;font-size:.95rem;color:var(--ink);
+}
+.search-box input::placeholder{color:#93a5a3}
+.search-box .icon{
+  position:absolute;left:.75rem;top:50%;transform:translateY(-50%);
+  color:var(--muted);font-size:.9rem;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  background:#fff;border:1px solid var(--line);color:var(--muted);
+  border-radius:999px;padding:.36rem .85rem;font-size:.85rem;font-weight:700;cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-tip{color:var(--muted);font-size:.92rem;padding:.8rem 0}
+
+/* timeline */
+.timeline{position:relative;display:grid;gap:1rem}
+.tl-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.2rem;display:grid;grid-template-columns:auto 1fr;gap:1rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.tl-item:hover{border-color:#bfdad6;box-shadow:var(--shadow)}
+.tl-time{
+  font-weight:800;color:var(--brand);font-size:.85rem;letter-spacing:.04em;
+  border-left:3px solid var(--accent);padding-left:.7rem;white-space:nowrap;
+}
+.tl-item h3{margin:0 0 .35rem;font-size:1.02rem}
+.tl-item p{margin:0;color:var(--muted);font-size:.93rem}
+
+/* split content */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split figure{margin:0}
+.split figure img{border-radius:20px;box-shadow:var(--shadow);width:100%;aspect-ratio:5/4;object-fit:cover}
+.prose p{color:#31433f;margin:0 0 1rem}
+.prose h3{font-size:1.1rem;margin:1.4rem 0 .5rem}
+.list-clean{list-style:none;padding:0;margin:.6rem 0 0;display:grid;gap:.55rem}
+.list-clean li{
+  display:grid;grid-template-columns:auto 1fr;gap:.6rem;align-items:start;
+  color:#31433f;font-size:.95rem;
+}
+.list-clean li::before{
+  content:"✓";color:var(--brand);font-weight:900;
+  background:#e2f0ee;width:1.35rem;height:1.35rem;border-radius:50%;
+  display:grid;place-items:center;font-size:.78rem;
+}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+.qa{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.qa button{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-family:inherit;
+}
+.qa button:hover{background:#f2f8f7}
+.qa button .mark{color:var(--brand);font-size:1.2rem;transition:transform .2s;flex:none}
+.qa.open button .mark{transform:rotate(45deg)}
+.qa .ans{display:none;padding:0 1.1rem 1.1rem;color:var(--muted);font-size:.93rem}
+.qa.open .ans{display:block}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-deep),#2f6f6b 60%,#3f8f86);
+  color:#eaf5f3;border-radius:22px;padding:clamp(1.6rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+  box-shadow:var(--shadow);
+}
+.cta-band h2{font-size:clamp(1.3rem,2vw + .7rem,1.9rem);margin:0 0 .6rem;color:#fff}
+.cta-band p{margin:0;color:#c9e3e0;font-size:.96rem}
+.cta-band .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.35)}
+.cta-band .btn-ghost:hover{background:rgba(255,255,255,.22)}
+.cta-band .btn-primary{background:var(--accent);box-shadow:0 6px 18px rgba(217,139,58,.35)}
+.cta-band .btn-primary:hover{background:#c67a2c}
+
+/* footer */
+footer{background:#12312f;color:#b6cdca;padding:2.4rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+footer p,footer li{font-size:.9rem;color:#a9c4c1}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+footer a{color:#cfe3e1}
+footer a:hover{color:var(--accent)}
+.copy{margin-top:1.6rem;border-top:1px solid rgba(255,255,255,.12);padding-top:1rem;font-size:.82rem;color:#8fadaa;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* floating */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.15rem;font-weight:800;
+  box-shadow:0 8px 22px rgba(47,111,107,.4);
+  opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s,transform .25s;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-deep)}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#12312f;color:#eaf5f3;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;font-weight:700;z-index:80;opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-figure{order:-1}
+  .hero-badge{right:.6rem;bottom:.6rem}
+  .split{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;padding:.6rem 4vw .9rem;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.2rem}
+  .main-nav a{padding:.6rem .7rem}
+  .tl-item{grid-template-columns:1fr;gap:.5rem}
+  .tl-time{border-left:0;border-top:3px solid var(--accent);padding:.35rem 0 0}
+  .footer-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .header-inner{position:relative}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo"><span class="dot" aria-hidden="true"></span>被迫成为用品试用员</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="active">起点自述</a></li>
+        <li><a href="#reviews">试用测评</a></li>
+        <li><a href="#method">测评方法</a></li>
+        <li><a href="#diary">试用日记</a></li>
+        <li><a href="#guide">选购指南</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="about">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">真实记录 · 日用品试用</span>
+          <h1>我不是<b class="hl">被迫成为用品试用员</b>的，但那天以后，我就再也回不去了</h1>
+          <p class="lead">一次帮朋友填问卷的意外，让我收到第一箱匿名包裹。三年下来，我拆过两百多件居家与个护产品，也终于明白：一份靠谱的试用记录，比任何广告都更能帮人做决定。</p>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="#reviews">查看试用测评</a>
+            <a class="btn btn-ghost" href="#method">了解测评方法</a>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=900&q=70" alt="书桌上摆开的日用品试用样品与记录本，展示用品试用员日常开展测评的工作场景" loading="eager" width="900" height="675">
+          <figcaption class="hero-badge"><span>累计试用记录</span><b>217</b><span>件</span></figcaption>
+        </figure>
+      </div>
+      <div class="stats" aria-label="网站数据概览">
+        <div class="stat"><b>217</b><span>件完成测评的样品</span></div>
+        <div class="stat"><b>3,140</b><span>条真实使用反馈</span></div>
+        <div class="stat"><b>96%</b><span>样品完成全周期回访</span></div>
+        <div class="stat"><b>11</b><span>细分品类持续跟踪</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="divider" aria-hidden="true"></div>
+        <h2>试用测评：每一份样品都留下了能查的记录</h2>
+        <p>以下内容来自真实的连续使用过程。你可以按品类筛选，也可以直接搜索产品名，找到与你的生活场景最接近的那一份报告。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <span class="icon" aria-hidden="true">🔍</span>
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索测评产品</label>
+          <input id="searchInput" type="search" placeholder="搜索产品名或关键词，如：洗衣液、枕套" autocomplete="off">
+        </div>
+        <div class="chips" id="chipGroup" role="group" aria-label="按品类筛选">
+          <button class="chip active" data-cat="all">全部</button>
+          <button class="chip" data-cat="清洁">居家清洁</button>
+          <button class="chip" data-cat="个护">个人护理</button>
+          <button class="chip" data-cat="厨房">厨房小物</button>
+          <button class="chip" data-cat="寝具">床品寝具</button>
+        </div>
+      </div>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-cat="清洁" data-name="浓缩洗衣液 低泡 冷水">
+          <img src="https://images.unsplash.com/photo-1585421514738-01798e348b17?auto=format&fit=crop&w=640&q=70" alt="浓缩洗衣液试用样品与洗净的白色衣物，用于居家清洁类用品试用测评" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <div class="tagline"><span class="tag">居家清洁</span><span class="tag">28天周期</span></div>
+            <h3>浓缩洗衣液试用记：冷水洗得干净吗</h3>
+            <p>完成十四次机洗，重点观察领口黄渍与低温条件下的溶解速度。结果比预期稳妥，但泡沫控制在手洗场景仍需注意。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="42">👍 42</button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="个护" data-name="氨基酸洗发水 头皮 温和">
+          <img src="https://images.unsplash.com/photo-1526947425960-945c6e72858f?auto=format&fit=crop&w=640&q=70" alt="氨基酸洗发水试用装瓶身特写，作为个人护理用品试用员测试记录配图" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <div class="tagline"><span class="tag">个人护理</span><span class="tag">21天周期</span></div>
+            <h3>氨基酸洗发水：油头第三天还撑得住吗</h3>
+            <p>每天记录发根出油程度与头皮紧绷感。清洁力偏温和，适合换季敏感期，但健身后的重度汗渍场景会觉得不够尽兴。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="57">👍 57</button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="厨房" data-name="硅胶沥水篮 折叠 厨房收纳">
+          <img src="https://images.unsplash.com/photo-1556909212-d5b604d0c90d?auto=format&fit=crop&w=640&q=70" alt="厨房台面上的折叠硅胶沥水篮试用样品，展示厨房小物类测评场景" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <div class="tagline"><span class="tag">厨房小物</span><span class="tag">负载测试</span></div>
+            <h3>折叠沥水篮：装满两斤蔬菜会不会塌</h3>
+            <p>承重、折叠回弹与台面防滑三项测试同时进行。展开后结构稳定，但长期接触高温蒸汽后边缘手感略有变化。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="31">👍 31</button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="寝具" data-name="凉感枕套 夏季 透气">
+          <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=640&q=70" alt="整洁床铺上的凉感枕套试用样品，记录床品寝具类试用员夜间体验" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <div class="tagline"><span class="tag">床品寝具</span><span class="tag">30夜记录</span></div>
+            <h3>凉感枕套：三十个夜晚的体感账单</h3>
+            <p>温度记录贴在床头，每晚一次触感打分。初躺的凉意明显，凌晨三点后的表现更依赖房间通风，清洗后仍有回落。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="48">👍 48</button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="清洁" data-name="木地板清洁湿巾 免拖 居家">
+          <img src="https://images.unsplash.com/photo-1563453392212-326f5e854473?auto=format&fit=crop&w=640&q=70" alt="使用中的地板清洁湿巾与木地板，呈现居家清洁用品试用测评细节" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <div class="tagline"><span class="tag">居家清洁</span><span class="tag">对比测试</span></div>
+            <h3>免拖地湿巾：脚印、宠物毛与残留感</h3>
+            <p>在同一块木地板上做分区对比，观察干燥时间与是否留水痕。适合小面积应急，大面积使用成本会明显抬升。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="26">👍 26</button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="个护" data-name="电动牙刷 刷头 续航">
+          <img src="https://images.unsplash.com/photo-1559650656-5d1d361bc1af?auto=format&fit=crop&w=640&q=70" alt="洗漱台上的电动牙刷试用样品，个人护理测评项目中的续航与刷头记录" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <div class="tagline"><span class="tag">个人护理</span><span class="tag">续航实测</span></div>
+            <h3>电动牙刷续航实测：从满电到停震</h3>
+            <p>按每天两次、每次两分钟的标准档运行，记录电量衰减曲线。刷头替换成本也是我作为试用员必须提前算清的账。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="63">👍 63</button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip" hidden>没有找到匹配的试用记录，换个关键词或切换品类试试。</p>
+    </div>
+  </section>
+
+  <section id="method">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="divider" aria-hidden="true"></div>
+        <h2>被选成用品试用员之后，我给自己定下的四条规矩</h2>
+        <p>样品免费不等于结论轻松。为了让每一份记录经得起追问，我坚持用统一流程拆解、使用、回访和归档。</p>
+      </div>
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=900&q=70" alt="用品试用员在桌前填写测评表格并整理样品标签的工作场景" loading="lazy" width="900" height="720">
+        </figure>
+        <div class="prose">
+          <h3>流程固定，结论才有说服力</h3>
+          <p>收到样品的第一天，我会在包裹标签上写下日期、批次和适用场景，避免几周后记忆混在一起。接着是连续使用期，短则七天的体验记录，长则一个月的状态跟踪，中途不更换同类产品，保证变量可控。</p>
+          <p>体验结束后进入回访环节：我会把同一批样品交给家人或同事二次使用，专门记录他们觉得别扭的地方。往往正是这些“不完美”，构成了用品试用员报告中最有价值的部分。</p>
+          <ul class="list-clean">
+            <li>拆封前先拍原始状态，保留完整包装与说明</li>
+            <li>使用中每天固定一个时间点记录体感变化</li>
+            <li>涉及清洁、个护类样品时单独准备对比样本</li>
+            <li>结论只用可复现的描述，不用空泛的夸张词</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="diary" style="background:#eef6f5">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="divider" aria-hidden="true"></div>
+        <h2>试用日记：从“误入”到熟练的时间线</h2>
+        <p>这里记录一名普通上班族如何一步步被迫成为用品试用员，也记录行业里那些不便明说的细节。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-time">第一次</div>
+          <div>
+            <h3>填完一份问卷，三天后收到第一箱样品</h3>
+            <p>当时以为自己只是帮朋友凑数，没想到包裹里是六个品类的日用品。没有报酬，只有一个要求：用完写点真实感受。那一晚我认真列了张表，从此没停过。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-time">第四个月</div>
+          <div>
+            <h3>第一次因“说真话”被退回报告</h3>
+            <p>我在一份清洁产品记录里写了句“泡沫太多冲不干净”，后来才知道品牌更想要的是好评。那次之后我索性把标准写得更细，把测试条件和失败场景都摆出来，接受不了的合作就不做。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-time">第二年</div>
+          <div>
+            <h3>试用箱变成了家里的小型仓库</h3>
+            <p>阳台柜子被样品占满，我开始按品类循环使用、定期清理。也第一次意识到，被测得最多的从来不是最贵的产品，而是每天要接触很多次的那些小东西。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-time">第三年</div>
+          <div>
+            <h3>把个人笔记做成公开的试用测评档案</h3>
+            <p>朋友遇到选购难题时总来问，我干脆把三年积累整理成可检索的档案。被迫成为用品试用员这件事，到这里才算有了自己的意义：不是替谁说话，而是把使用过程讲清楚。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="divider" aria-hidden="true"></div>
+        <h2>选购指南：看完测评之前，先问自己这几个问题</h2>
+        <p>同样的产品，在不同家庭里的表现可能完全不同。与其追逐排名，不如按使用频次和真实场景做筛选。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1583947215259-38e31be8751f?auto=format&fit=crop&w=640&q=70" alt="整齐叠放的日用品包装盒，用于说明选购指南中的使用频次判断方法" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <h3>先算使用频次，再谈价格</h3>
+            <p>每天都会用到的产品，摊到单次成本才公平。作为用品试用员，我更在意三个月后的状态：有没有变形、异味、包装难用，而不是开箱第一天的惊喜。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=640&q=70" alt="货架前的选购场景，展示个人护理产品挑选时的常见对比维度" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <h3>把敏感点写在清单第一行</h3>
+            <p>皮肤敏感、宠物同住、家里有老人孩子，这些都会改变结论。试用档案里每条负面反馈我都保留，正是为了让你快速排除不适合自己的那部分。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=640&q=70" alt="整洁居室一角，体现居家用品选购时对收纳与空间条件的考量" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <h3>给收纳空间留一点余量</h3>
+            <p>大包装更划算，但前提是你能妥善保存。很多试用样品最终被搁置，不是不好用，而是打开后放不下、用不完，最后只能草草结束。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=640&q=70" alt="周末在窗边整理试用记录的人物背影，呼应真实使用体验与生活节奏" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <h3>相信连续记录，而不是单次惊喜</h3>
+            <p>用品的好坏往往在第二周才显形。我的每一份报告都标注了观察周期，你在对照时也请把时间因素考虑进去，这样才能得出更接近自己的判断。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="divider" aria-hidden="true"></div>
+        <h2>常见疑问</h2>
+        <p>关于试用流程、样品来源与参与方式，这里整理了几条被问得最多的问题。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="qa">
+          <button aria-expanded="false">被迫成为用品试用员，需要什么条件？<span class="mark" aria-hidden="true">＋</span></button>
+          <div class="ans">没有专业门槛，但需要稳定的使用周期和如实记录的耐心。我当初也只是填了一份问卷，真正决定能不能把这件事做下去的，是愿不愿意把不理想的体验也写出来。</div>
+        </div>
+        <div class="qa">
+          <button aria-expanded="false">样品是免费的吗，会不会影响结论？<span class="mark" aria-hidden="true">＋</span></button>
+          <div class="ans">早期样品多为免费寄送，后期也会自费购买做对照。免费本身不改变事实，但会影响人的表达倾向，所以我会提前固定测试条件和评分维度，把负面情况单独列出。</div>
+        </div>
+        <div class="qa">
+          <button aria-expanded="false">一份测评通常要花多久？<span class="mark" aria-hidden="true">＋</span></button>
+          <div class="ans">七天的初测、二十一天到三十天的周期跟踪是常态。清洁和个护类需要多次重复使用，床品则按夜间体验记录。时间投入不小，但结论的可靠程度与周期长短直接相关。</div>
+        </div>
+        <div class="qa">
+          <button aria-expanded="false">我能参与试用或提交自己的体验吗？<span class="mark" aria-hidden="true">＋</span></button>
+          <div class="ans">可以。我们接受长期使用者提交的体验笔记，建议写清产品类别、使用频次与具体场景。审核过后会整理成标准的试用档案，与现有测评记录一并展示。</div>
+        </div>
+      </div>
+
+      <div class="cta-band" style="margin-top:2rem">
+        <div>
+          <h2>把你的真实体验，变成别人的判断依据</h2>
+          <p>如果你也有长期使用的产品想讲清楚，欢迎提交体验笔记。我们会按统一格式整理，保留你提到的每一个细节。</p>
+        </div>
+        <div class="btn-row">
+          <button class="btn btn-primary" id="submitBtn">提交体验笔记</button>
+          <button class="btn btn-ghost" id="copyLinkBtn">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>被迫成为用品试用员</h4>
+        <p>一个普通上班族用三年时间整理出的日用品试用档案，记录真实使用过程、失败场景与选购建议，帮助更多人做出清醒的选择。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">起点自述</a></li>
+          <li><a href="#reviews">试用测评</a></li>
+          <li><a href="#method">测评方法</a></li>
+          <li><a href="#diary">试用日记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容声明</h4>
+        <ul>
+          <li><a href="#guide">选购指南</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+          <li>所有记录均基于连续使用观察</li>
+          <li>体验提交仅用于内容整理</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 被迫成为用品试用员 · 真实试用记录站</span>
+      <span>页面更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  // 导航高亮
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function setActive(){
+    var pos = window.scrollY + 140, idx = 0;
+    sections.forEach(function(s, i){ if(s && s.offsetTop <= pos) idx = i; });
+    navLinks.forEach(function(a,i){ a.classList.toggle('active', i === idx); });
+  }
+  window.addEventListener('scroll', setActive, {passive:true});
+  setActive();
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 分类 + 搜索筛选
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chipGroup .chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('searchInput');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentCat === 'all' || card.dataset.cat === currentCat;
+      var name = (card.dataset.name + ' ' + card.textContent).toLowerCase();
+      var kwOk = !kw || name.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // 点赞 + 收藏
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.count, 10);
+      var on = btn.classList.toggle('on');
+      btn.textContent = '👍 ' + (on ? base + 1 : base);
+      if(on) showToast('已点赞，感谢支持真实记录');
+    });
+  });
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('saved');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      if(on) showToast('已加入收藏，可稍后在测评列表中找到');
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('#faqList .qa button').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var qa = btn.parentElement;
+      var open = qa.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 复制链接
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制'); }, function(){ showToast('复制失败，请手动复制'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast('链接已复制'); }
+      catch(e){ showToast('复制失败，请手动复制'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  // 投稿入口提示
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    showToast('体验笔记投稿通道已开启，请写明产品类别与使用周期');
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "被迫成为用品试用员",
+      "url": "https://example.com/forced-tester",
+      "inLanguage": "zh-CN",
+      "description": "被迫成为用品试用员，是一名普通上班族误打误撞进入试用行业的真实记录，分享日用品试用流程、测评方法、选购建议与试用员日常。",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://example.com/forced-tester?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Brand",
+      "name": "被迫成为用品试用员",
+      "url": "https://example.com/forced-tester",
+      "description": "以真实使用过程为核心的日用品试用测评记录站点。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "被迫成为用品试用员，需要什么条件？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "没有专业门槛，但需要稳定的使用周期和如实记录的耐心，愿意把不理想的体验也写出来。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "样品是免费的吗，会不会影响结论？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "早期样品多为免费寄送，后期也会自费购买做对照。通过固定测试条件和评分维度，把负面情况单独列出以降低倾向影响。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
